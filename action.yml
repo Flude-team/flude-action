@@ -60,7 +60,7 @@ inputs:
     default: ''
   cpp-std:
     description: >
-      Optional C++ standard the syntactic parser evaluates #if for: c++11, c++14, c++17, c++20 or c++23.
+      Optional C++ standard the syntactic parser evaluates #if for: c++98, c++03, c++11, c++14, c++17, c++20 or c++23.
       If omitted, the standard the repository's top-level CMakeLists.txt names is used, else c++17.
     required: false
     default: ''
